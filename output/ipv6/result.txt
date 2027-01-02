@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-02 03:34:53,http://cdn5.163189.xyz/163189/rthk33
+2027-01-02 11:59:05,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -12,22 +12,21 @@ CCTV-12,http://cdn5.163189.xyz/163189/cctv12
 CCTV-14,https://php.jdshipin.com/TVOD/iptv.php?id=cctv14
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
-CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16
 CCTV-16,https://cdn.qd.je/163189.php?id=cctv16
+CCTV-16,http://cdn5.163189.xyz/163189/cctv16
+CCTV-16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
-广东卫视,http://go.kdsvip.top/ysp/gdws
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 
 ☘️广东频道,#genre#
 广东珠江,https://2.fast.hidns.vip/163189/gdzj
-广东体育,https://2.fast.hidns.vip/163189/gdty
 广东体育,http://cdn5.163189.xyz/163189/gdty
+广东体育,https://2.fast.hidns.vip/163189/gdty
 
 ☘️浙江频道,#genre#
 浙江钱江都市,https://ali-xwl.cztv.com/live/channel021080Pnew.m3u8
@@ -47,8 +46,8 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 浙江留学,https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 浙江民生休闲,https://ali-xwl.cztv.com/live/channel061080Pnew.m3u8
 浙江休闲台,http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
-诸暨新闻综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
 诸暨新闻综合,https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+诸暨新闻综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
 龙游生活娱乐,https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 龙游生活娱乐,http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 龙游新闻综合,http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed
@@ -85,11 +84,8 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 ☘️重庆频道,#genre#
 
 ☘️江苏频道,#genre#
-新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
-新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd
 新沂生活,http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd
-镇江新闻综合,http://www.ikerobot.com:1234/639731783
 
 ☘️辽宁频道,#genre#
 辽宁都市,https://ls.qingting.fm/live/1099/64k.m3u8
@@ -114,8 +110,8 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 
 ☘️四川频道,#genre#
 叙永综合,rtmp://luzhi.xuyongrongmei.com:1935/live/xyxw?zsicd
-松潘新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd
 松潘新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8
+松潘新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd
 汶川新闻综合,rtmp://live.iwcmt.cn:1936/live/zhxw
 泸县新闻综合,https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
 营山电视台,https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8
@@ -125,12 +121,10 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 
 ☘️福建频道,#genre#
 三明新闻综合,https://ls.qingting.fm/live/5022100/64k.m3u8
-三明新闻综合,http://ls.qingting.fm/live/4885.m3u8
 云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian,
-云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian
 云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8
+云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian
 厦门卫视,https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee839e1079.ctv
-厦门卫视,http://go.kdsvip.top/ysp/xmws
 福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 福建海峡卫视,http://r.jdshipin.com/WtYt3
 
@@ -168,8 +162,6 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 ☘️山西频道,#genre#
 古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
 怀仁综合,http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8?zshanxd
-怀仁综合,https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8
-汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
 
 ☘️安徽频道,#genre#
 祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
@@ -190,30 +182,29 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 安多卫视,rtmp://liveout.xntv.tv/a65jur/96iln2
 
 ☘️黑龙江频道,#genre#
-黑龙江新闻,http://ls.qingting.fm/live/4974/64k.m3u8
 黑龙江新闻,https://ls.qingting.fm/live/4974/64k.m3u8
 
 🌊港·澳·台,#genre#
 翡翠台,http://cdn10.123.rr.kg/163189/fct/
-翡翠台,http://cdn5.163189.xyz/163189/fct2
-翡翠台,http://cdn5.163189.xyz/163189/jade
-翡翠台,https://cdn.qd.je/163189.php?id=jade
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
 翡翠台,https://10.fast.hidns.vip/163189/fct/
+翡翠台,https://cdn.qd.je/163189.php?id=jade
+翡翠台,http://cdn5.163189.xyz/163189/fct2
 翡翠台,http://cdn5.163189.xyz/163189/hlfct
+翡翠台,http://cdn5.163189.xyz/163189/jade
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 明珠台,http://r.jdshipin.com/jUx8K
-凤凰中文,https://cdn.qd.je/163189.php?id=fhzw
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw
+凤凰中文,https://cdn.qd.je/163189.php?id=fhzw
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 凤凰中文,https://cdn3.indevs.in/stream/live/fhzw/
 凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
-凤凰资讯,https://cdn.qd.je/163189/fhzx
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
+凤凰资讯,https://cdn.qd.je/163189/fhzx
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
-Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
+Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 Viutv,http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv
 无线新闻,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbxw
 
@@ -231,8 +222,8 @@ Viutv,http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv
 足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
 
 🪁动画频道,#genre#
-七龙珠,https://live.metshop.top/huya/11601966
 七龙珠,https://live.ottiptv.cc/huya/11601966
+七龙珠,https://live.metshop.top/huya/11601966
 海绵宝宝,https://live.metshop.top/douyu/3949681
 中华小当家,https://live.metshop.top/huya/11342413
 猫和老鼠,https://live.metshop.top/huya/11352879
